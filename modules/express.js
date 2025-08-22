@@ -14,6 +14,7 @@ app.use((req, res, next) => {
   console.log(`✏️ Content Type: ${req.headers["content-type"]}`);
   console.log(`📆 Date: ${new Date()}`);
 
+  // Call the next middleware or route handler, non blocking application
   next();
 });
 
